@@ -1,0 +1,85 @@
+/* Custom utility configurations for the search transition layer */
+.serchbox-div {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: #ffffff;
+  padding: 15px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 999;
+  animation: slideDown 0.25s ease-out forwards;
+}
+
+.close-search {
+  cursor: pointer;
+  font-size: 20px;
+  padding: 0 10px;
+  line-height: inherit;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* Mobile Accordion Drawer Fallbacks */
+@media (max-width: 767px) {
+  .menu-mobwe {
+    display: block !important;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 280px;
+    height: 100vh;
+    background: #1a1a1a;
+    z-index: 10000;
+    padding: 20px;
+    box-shadow: -2px 0 10px rgba(0,0,0,0.3);
+  }
+  
+  .close-menu-wrapper {
+    text-align: right;
+    font-size: 30px;
+    color: #fff;
+    cursor: pointer;
+  }
+
+  .menu-item-has-children i {
+    margin-right: 8px;
+    color: #4f5aff;
+  }
+
+  .sub-menu {
+    display: none;
+  }
+
+  .sub-menu.open {
+    display: block !important;
+    background: #2a2a2a;
+    padding-left: 15px;
+  }
+}
+
+/* Base Keyframe definitions for smooth drop menus */
+@keyframes slideDown {
+  from {
+    transform: translateY(-10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+.hero {
+  min-height: 80vh; /* Gives the image plenty of room to show up beautifully */
+  display: flex;
+  align-items: center;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+}
