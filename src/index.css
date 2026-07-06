@@ -256,7 +256,7 @@ a {
   gap: 16px;
 }
 
-.contactForm input,
+/* .contactForm input,
 .contactForm textarea {
   width: 100%;
   padding: 14px 16px;
@@ -265,6 +265,26 @@ a {
   background: #111c31;
   color: white;
   outline: none;
+} */
+
+.contactForm input,
+.contactForm select,
+.contactForm textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #111c31;
+  color: white;
+  outline: none;
+  font-family: inherit; /* Ensures text size/font matches your inputs */
+  box-sizing: border-box; /* Prevents padding from breaking width: 100% */
+}
+
+/* Optional: Styles the actual dropdown menu options so they don't look white on light themes */
+.contactForm select option {
+  background: #111c31;
+  color: white;
 }
 
 .contactForm input::placeholder,
